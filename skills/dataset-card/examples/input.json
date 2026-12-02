@@ -1,0 +1,6 @@
+{
+  "source": "Our own labeled invoices from 2025.",
+  "license": "CC-BY-4.0",
+  "size": "400 rows",
+  "known_limits": "English invoices only, no medical bills."
+}
